@@ -1,5 +1,5 @@
 # KOVANICA: FOUNDRY — Nginx /foundry subpath & /foundry-ws proxy template
-# Include inside the existing kovanica.online HTTPS server block on seed1.
+# Include inside the existing kovanica.online HTTPS server block.
 #
 # Build client:
 #   cd /opt/kovanica-game && npm ci && npm run build

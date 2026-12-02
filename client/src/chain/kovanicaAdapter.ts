@@ -94,7 +94,9 @@ export function formatAtomsToKvnc(atomsRaw: string | number | bigint): string {
 
 export function getActiveNetwork(): KovanicaNetworkConfig {
   const envChain = Number(import.meta.env?.VITE_KOVANICA_CHAIN_ID ?? 2);
-  return envChain === 1 ? KOVANICA_NETWORKS[1] : KOVANICA_NETWORKS[2];
+  const base = envChain === 1 ? KOVANICA_NETWORKS[1] : KOVANICA_NETWORKS[2];
+  const rpcOverride = (import.meta.env?.VITE_KOVANICA_RPC_URL as string | undefined)?.trim();
+  return rpcOverride ? { ...base, rpcUrl: rpcOverride } : base;
 }
 
 export function createInitialWalletState(): WalletSessionState {
@@ -140,11 +142,12 @@ export async function fetchLiveChainTelemetry(
   network: KovanicaNetworkConfig,
   address?: string
 ): Promise<{ rpcHealthy: boolean; rpcHeight?: number; kvncBalance?: string }> {
-  const sync = await rpcCall<{ committed_height?: number; height?: number }>(
-    network.rpcUrl,
-    "kovanica_syncStatus"
-  );
-  const rpcHeight = sync?.committed_height ?? sync?.height;
+  const sync = await rpcCall<{
+    committedHeight?: number;
+    committed_height?: number;
+    height?: number;
+  }>(network.rpcUrl, "kovanica_syncStatus");
+  const rpcHeight = sync?.committedHeight ?? sync?.committed_height ?? sync?.height;
   let kvncBalance: string | undefined;
 
   if (address && validatePro21Address(address)) {
