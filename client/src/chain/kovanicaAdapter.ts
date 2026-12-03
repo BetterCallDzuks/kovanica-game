@@ -11,7 +11,7 @@ export interface KovanicaNetworkConfig {
 export const KOVANICA_NETWORKS: Record<1 | 2, KovanicaNetworkConfig> = {
   2: {
     chainId: 2,
-    networkTag: "2-24cdb5fadd98b207",
+    networkTag: "2-cacc3b6fc60b798b",
     name: "Kovanica Testnet (Chain 2)",
     rpcUrl: "https://rpc-testnet.kovanica.online/rpc",
     explorerUrl: "https://testnet.kovanica.online",
@@ -20,7 +20,7 @@ export const KOVANICA_NETWORKS: Record<1 | 2, KovanicaNetworkConfig> = {
   },
   1: {
     chainId: 1,
-    networkTag: "1-f35df34c92001436",
+    networkTag: "1-9b919beb41437b4e",
     name: "Kovanica Mainnet (Chain 1 · Jan 1, 2027)",
     rpcUrl: "https://rpc.kovanica.online/rpc",
     explorerUrl: "https://kovanica.online",

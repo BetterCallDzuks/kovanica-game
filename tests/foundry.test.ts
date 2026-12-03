@@ -519,8 +519,8 @@ describe("Phase C: Production Load Stability & Mainnet Cutover Config", () => {
 
   it("pins canonical Testnet (Chain 2) and Mainnet (Chain 1) RPCs and network tags", () => {
     expect(KOVANICA_NETWORKS[2].rpcUrl).toBe("https://rpc-testnet.kovanica.online/rpc");
-    expect(KOVANICA_NETWORKS[2].networkTag).toBe("2-24cdb5fadd98b207");
+    expect(KOVANICA_NETWORKS[2].networkTag).toBe("2-cacc3b6fc60b798b");
     expect(KOVANICA_NETWORKS[1].rpcUrl).toBe("https://rpc.kovanica.online/rpc");
-    expect(KOVANICA_NETWORKS[1].networkTag).toBe("1-f35df34c92001436");
+    expect(KOVANICA_NETWORKS[1].networkTag).toBe("1-9b919beb41437b4e");
   });
 });
