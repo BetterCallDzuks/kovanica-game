@@ -1,7 +1,7 @@
 # KOVANICA: FOUNDRY — Game Design Document (GDD)
 
 > [!IMPORTANT]
-> **Clean-Slate Redesign:** This document specifies a 100% brand-new 3D browser-based PvP shooter built from scratch for Kovanica Protocol. Zero code, mechanics, or assets are reused from the deprecated Phase 0 prototype. `kovanica-l1` consensus remains strictly untouched (audit-frozen at `80eec39`).
+> **Clean-Slate Redesign:** This document specifies a 100% brand-new 3D browser-based PvP shooter built from scratch for Kovanica Protocol. Zero code, mechanics, or assets are reused from the deprecated Phase 0 prototype. `kovanica-l1` consensus remains strictly untouched (audit-frozen at `e059844 (v1.0.3-node)`).
 
 ---
 
@@ -175,7 +175,7 @@ Because real `KVNC` is paid out, the client is treated as **100% untrusted**:
 
 ---
 
-## 8. Kovanica Protocol Integration (`kovanica-sdk v0.10.0`)
+## 8. Kovanica Protocol Integration (`kovanica-sdk v1.0.1`)
 
 | Feature | SDK Primitive / Module | How `KOVANICA: FOUNDRY` Uses It |
 |---|---|---|
@@ -197,7 +197,7 @@ Because real `KVNC` is paid out, the client is treated as **100% untrusted**:
 
 ## 9. Phase 1 Playable Prototype Scope (Next Step After Approval)
 
-Once you approve this GDD, I will **wipe `/home/antonio/kovanica-protocol/kovanica-game`** and build a clean, immediately playable v1 prototype from scratch:
+Once you approve this GDD, I will **wipe `kovanica-game (BetterCallDzuks/kovanica-game)`** and build a clean, immediately playable v1 prototype from scratch:
 
 ```text
 kovanica-game/
